@@ -1,3 +1,6 @@
 name = "3kmfi6hp-edtunnel-20240711"
 main = "_worker.js"
 compatibility_date = "2024-07-11"
+
+[vars]
+UUID = "d342d11e-d424-4583-b36e-524ab1f0afa4"
